@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: labeex/cicdeex
-          ref: 1.1.1
+          ref: 1.2.0
           token: ${{ secrets.CICDEEX_TOKEN }}
           path: .cicdeex
           persist-credentials: false
